@@ -31,7 +31,7 @@
     "demo:export": "node scripts/export-demo.mjs"
   },
   "dependencies": {
-    "hono": "^4.10.0",
+    "hono": "^4.13.23",
     "zod": "^4.1.0"
   },
   "devDependencies": {
